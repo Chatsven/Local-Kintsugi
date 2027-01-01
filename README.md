@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/badges/icon.png" width="180" alt="Kintsugi Engine">
+  <img src="assets/icon.png" width="180" alt="Kintsugi Engine">
 </p>
 
-<h1 align="center">Kintsugi Engine: DeepSeek V4.1 Flash At 24 tok/s On A 24 GB Mac</h1>
+<h1 align="center">Kintsugi Engine </h1>
 
 <p align="center">
   <b>DeepSeek V4.1 Flash (UD-IQ1_S, ~233 GB) on Apple M5, 24 GB unified memory.</b><br>
