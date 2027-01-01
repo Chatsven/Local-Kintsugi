@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/icon.png" width="180" alt="Kintsugi Engine">
+  <img src="assets/badges/icon.png" width="180" alt="Kintsugi Engine">
 </p>
 
-<h1 align="center">Kintsugi Engine </h1>
+<h1 align="center">Kintsugi Engine: DeepSeek V4.1 Flash At 24 tok/s On A 24 GB Mac</h1>
 
 <p align="center">
   <b>DeepSeek V4.1 Flash (UD-IQ1_S, ~233 GB) on Apple M5, 24 GB unified memory.</b><br>
@@ -18,6 +18,7 @@ thinking off. Generation tok/s.
 | Engine | Chinese | English | Chat | HTML | All | Total time |
 |---|---:|---:|---:|---:|---:|---:|
 | **Kintsugi R71** | **18.51** | **22.12** | **19.41** | **30.38** | **23.93** | **77.06 s** |
+| LocalMaxxer 0.4.0 (11 GiB budget) | 7.91 | 7.15 | 7.84 | 8.42 | 7.99 | 452.10 s |
 | MacSeek (1.25 GiB cache) | 3.89 | 3.26 | 3.67 | 2.78 | 2.99 | 1,020.17 s |
 | Flash Engine | 1.46 | 1.49 | 1.47 | 1.56 | 1.53 | 2,047.75 s |
 | llama.cpp | 0.80 | 0.79 | 0.80 | 0.74 | 0.76 | 4,012.22 s |
@@ -25,8 +26,8 @@ thinking off. Generation tok/s.
 First-token median: Kintsugi **1.69 s**, MacSeek 8.29 s, Flash Engine
 11.27 s, llama.cpp 24.38 s.
 
-LocalMaxxer 0.4.0 produced no complete answer on 24 GB in three
-configurations (default, 8 GiB and 12 GiB GPU budget) and is not scored.
+LocalMaxxer 0.4.0 only completed the tasks with an 11 GiB GPU budget;
+default, 8, 12 and 16 GiB budgets failed to load or hit swap protection.
 
 ## How It Works
 
